@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Pizza Hut",
+    "address": "Jakarta",
+    "image": "https://i.imgur.com/9Xn6K6B.png",
+    "delivery_charge": 10000,
+    "hours": {
+      "Sunday": "09:00 - 22:00",
+      "Monday": "09:00 - 22:00",
+      "Tuesday": "09:00 - 22:00",
+      "Wednesday": "09:00 - 22:00",
+      "Thursday": "09:00 - 22:00",
+      "Friday": "09:00 - 22:00",
+      "Saturday": "09:00 - 22:00"
+    },
+    "menus": [
+      {
+        "name": "Pepperoni Pizza",
+        "price": 75000,
+        "url": "https://i.imgur.com/JyZ7Z2N.png",
+        "totalInCart": 0
+      }
+    ]
+  }
+]

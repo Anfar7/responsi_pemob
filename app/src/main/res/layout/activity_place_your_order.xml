@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Identitas Mahasiswa"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/inputName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Nama Lengkap"
+            android:textColor="@color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:paddingStart="12dp"
+            android:background="@drawable/edit_text_bg"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/inputNIM"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="NIM (Nomor Induk Mahasiswa)"
+            android:textColor="@color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:paddingStart="12dp"
+            android:background="@drawable/edit_text_bg"
+            android:inputType="number"
+            android:layout_marginBottom="12dp"/>
+
+        <EditText
+            android:id="@+id/inputProdi"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="Program Studi"
+            android:textColor="@color/black"
+            android:textColorHint="@android:color/darker_gray"
+            android:paddingStart="12dp"
+            android:background="@drawable/edit_text_bg"
+            android:layout_marginBottom="24dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rincian Pesanan"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/cartItemsRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Metode Pembayaran"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/rgPayment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp">
+            <RadioButton android:id="@+id/rbCash" android:text="Tunai (Bayar di Kantin)" android:textColor="@color/black" android:padding="8dp"/>
+            <RadioButton android:id="@+id/rbQRIS" android:text="QRIS / E-Wallet" android:textColor="@color/black" android:padding="8dp"/>
+            <RadioButton android:id="@+id/rbTransfer" android:text="Transfer Bank" android:textColor="@color/black" android:padding="8dp"/>
+        </RadioGroup>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp"
+            android:background="@drawable/edit_text_bg">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Total Pembayaran"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="18sp"/>
+            <TextView
+                android:id="@+id/tvTotalAmount"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textColor="@color/black"
+                android:textStyle="bold"
+                android:textSize="18sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/buttonPlaceYourOrder"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Konfirmasi Pesanan"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/primary_red"
+            android:textColor="@color/primary_yellow"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555931996696",
+    "project_id": "e-canteen-responsi",
+    "storage_bucket": "e-canteen-responsi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555931996696:android:42a979f8490bec358de96d",
+        "android_client_info": {
+          "package_name": "com.tata.responsi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgEyXF4l3IOlJDx63ZtWk7XuAMJeb4SlU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
